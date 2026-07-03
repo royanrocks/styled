@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Styled | Beta Styling Consultation</title>
+    <meta
+      name="description"
+      content="Styled is a free beta personal styling consultation that helps you solve a specific style problem using your wardrobe, taste, lifestyle, and budget."
+    />
+    <meta property="og:title" content="Styled | Beta Styling Consultation" />
+    <meta
+      property="og:description"
+      content="Tell me what style problem you are trying to solve, and I will help you move closer to your own vision."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="top-nav" aria-label="Main navigation">
+        <a class="brand" href="#top" aria-label="Styled home">Styled</a>
+        <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links">Menu</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#approach">Approach</a></li>
+          <li><a href="#intake">Intake</a></li>
+          <li><a href="#book">Book</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero section-frame">
+        <div class="hero-visual" aria-hidden="true">
+          <div class="fabric-card card-one"></div>
+          <div class="fabric-card card-two"></div>
+          <div class="fabric-card card-three"></div>
+        </div>
+        <div class="hero-content">
+          <p class="kicker">Personal Styling Beta</p>
+          <h1>Solve the style problem in front of you.</h1>
+          <p class="lead">
+            Tell me what style problem you are trying to solve, and I will help you solve it using
+            your current wardrobe, your taste, your lifestyle, and your budget.
+          </p>
+          <p class="lead-sub">
+            This is guidance, not judgment. The goal is to move you closer to your own vision,
+            without pushing you to buy things you do not need.
+          </p>
+          <div class="cta-row">
+            <a class="btn btn-primary" href="#intake">Start intake</a>
+            <a class="btn btn-ghost" href="#approach">See how it works</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-shell intro-grid" id="approach">
+        <div>
+          <p class="section-label">The beta consultation</p>
+          <h2>Clarify the problem, then define what useful looks like.</h2>
+        </div>
+        <div class="intro-copy">
+          <p>
+            The first call is casual and focused: your current style, your inspiration, your real
+            lifestyle, your budget, and the specific situation you want help with.
+          </p>
+          <p>
+            After the call, you get a simple plan with recommendations and next steps. We start with
+            what you already own first, then only talk about new pieces if they actually make sense.
+          </p>
+        </div>
+      </section>
+
+      <section class="section-shell process-grid" aria-label="Consultation process">
+        <article class="process-card">
+          <span>01</span>
+          <h3>Share the visuals</h3>
+          <p>Send current outfits, inspiration photos, sizing notes, budget, occasions, likes, and dislikes.</p>
+        </article>
+        <article class="process-card">
+          <span>02</span>
+          <h3>Name the problem</h3>
+          <p>Pick the style problem you want solved and rate your current confidence so the call has direction.</p>
+        </article>
+        <article class="process-card">
+          <span>03</span>
+          <h3>Book the call</h3>
+          <p>Once the intake is submitted, schedule a 30-minute Calendly consultation to align on next steps.</p>
+        </article>
+      </section>
+
+      <section class="section-shell form-section" id="intake">
+        <div class="form-heading">
+          <p class="section-label">Quick intake</p>
+          <h2>Before the call, send the basics.</h2>
+          <p>
+            No need to overthink this. The goal is to make the consultation visual, specific, and
+            useful from the start.
+          </p>
+        </div>
+
+        <form class="intake-form" id="styled-intake-form" novalidate>
+          <input type="text" name="company" class="honeypot" tabindex="-1" autocomplete="off" />
+
+          <div class="form-grid two-col">
+            <label>
+              First name *
+              <input type="text" name="firstName" autocomplete="given-name" required />
+            </label>
+            <label>
+              Last name *
+              <input type="text" name="lastName" autocomplete="family-name" required />
+            </label>
+          </div>
+
+          <div class="form-grid two-col">
+            <label>
+              Email *
+              <input type="email" name="email" autocomplete="email" required />
+            </label>
+            <label>
+              Phone
+              <input type="tel" name="phone" autocomplete="tel" />
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Links to 3-5 outfits you currently wear *
+              <textarea
+                name="currentOutfitLinks"
+                rows="3"
+                placeholder="Paste photo folder, Instagram, iCloud, Google Drive, or individual links."
+                required
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Links to 3-5 inspiration photos or styles you like *
+              <textarea
+                name="inspirationLinks"
+                rows="3"
+                placeholder="Paste inspiration links, Pinterest board, screenshots folder, brands, or references."
+                required
+              ></textarea>
+            </label>
+          </div>
+
+          <div class="form-grid two-col">
+            <label>
+              Height, sizing, and shoe size
+              <textarea
+                name="sizing"
+                rows="3"
+                placeholder="Only share what you are comfortable sharing."
+              ></textarea>
+            </label>
+            <label>
+              Rough budget range *
+              <select name="budget" required>
+                <option value="" selected disabled>Select one</option>
+                <option value="$0 - use what I already own">$0 - use what I already own</option>
+                <option value="Under $100">Under $100</option>
+                <option value="$100-$250">$100-$250</option>
+                <option value="$250-$500">$250-$500</option>
+                <option value="$500-$1,000">$500-$1,000</option>
+                <option value="$1,000+">$1,000+</option>
+                <option value="Not sure yet">Not sure yet</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="form-grid">
+            <label>
+              Any upcoming occasion, trip, interview, or life moment?
+              <textarea name="upcomingOccasions" rows="3"></textarea>
+            </label>
+          </div>
+
+          <div class="form-grid two-col">
+            <label>
+              Stores, brands, people, characters, or styles you like *
+              <textarea name="likes" rows="3" placeholder="Share 2-3 if you can." required></textarea>
+            </label>
+            <label>
+              Stores, brands, or styles you dislike *
+              <textarea name="dislikes" rows="3" placeholder="Share 2-3 if you can." required></textarea>
+            </label>
+          </div>
+
+          <fieldset class="choice-fieldset">
+            <legend>Main style problem *</legend>
+            <div class="choice-options">
+              <label><input type="radio" name="mainStyleProblem" value="Dress better for dates" required /> Dress better for dates</label>
+              <label><input type="radio" name="mainStyleProblem" value="Look sharper at work" /> Look sharper at work</label>
+              <label><input type="radio" name="mainStyleProblem" value="Better everyday outfits" /> Better everyday outfits</label>
+              <label><input type="radio" name="mainStyleProblem" value="Use current clothes better" /> Use the clothes I already own better</label>
+              <label><input type="radio" name="mainStyleProblem" value="Know what fits me" /> Know what actually fits me</label>
+              <label><input type="radio" name="mainStyleProblem" value="Shop more intentionally" /> Shop more intentionally</label>
+              <label><input type="radio" name="mainStyleProblem" value="Build a specific aesthetic" /> Build a specific aesthetic</label>
+              <label><input type="radio" name="mainStyleProblem" value="Event, trip, or interview" /> Event, trip, or interview coming up</label>
+              <label><input type="radio" name="mainStyleProblem" value="More intentional style" /> My style could be more intentional</label>
+              <label><input type="radio" name="mainStyleProblem" value="Other" /> Other</label>
+            </div>
+          </fieldset>
+
+          <div class="form-grid">
+            <label>
+              If other, or if you want to explain the problem in your own words
+              <textarea name="mainStyleProblemOther" rows="3"></textarea>
+            </label>
+          </div>
+
+          <fieldset class="choice-fieldset">
+            <legend>Current style confidence *</legend>
+            <div class="scale-options">
+              <label><input type="radio" name="confidence" value="1 - I feel lost / need a lot of help" required /> 1 - I feel lost / need a lot of help</label>
+              <label><input type="radio" name="confidence" value="2 - Some pieces, no clear direction" /> 2 - I have some pieces, but no clear direction</label>
+              <label><input type="radio" name="confidence" value="3 - Okay, but inconsistent" /> 3 - I am okay, but inconsistent</label>
+              <label><input type="radio" name="confidence" value="4 - Like my style, want to sharpen it" /> 4 - I like my style, but want to sharpen it</label>
+              <label><input type="radio" name="confidence" value="5 - Good, want refinement" /> 5 - I feel good, just want refinement</label>
+            </div>
+          </fieldset>
+
+          <div class="form-grid">
+            <label>
+              What would make this consultation feel useful? *
+              <textarea
+                name="successDefinition"
+                rows="4"
+                placeholder="Example: build 3 date-night outfits, look sharper at work, know what not to buy, or use my current wardrobe better."
+                required
+              ></textarea>
+            </label>
+          </div>
+
+          <p class="form-note">
+            After you submit, the next step is booking the 30-minute Calendly consultation.
+          </p>
+          <p class="form-error" id="form-error" role="alert" aria-live="polite"></p>
+          <p class="form-success" id="form-success" role="status" aria-live="polite"></p>
+
+          <button class="btn btn-primary form-submit" type="submit" id="form-submit">
+            Send intake
+          </button>
+        </form>
+      </section>
+
+      <section class="section-shell booking-section" id="book" hidden>
+        <div>
+          <p class="section-label">Next step</p>
+          <h2>Intake sent. Book your consultation.</h2>
+          <p>
+            Choose a 30-minute slot on Calendly so we can define the style problem, the outcome,
+            and the realistic path forward.
+          </p>
+        </div>
+        <a
+          class="btn btn-primary"
+          href="https://calendly.com/lawrenceorechnyc/30min"
+          target="_blank"
+          rel="noopener"
+        >
+          Book on Calendly
+        </a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>Styled - Guidance, not judgment.</p>
+    </footer>
+
+    <script src="/script.js"></script>
+  </body>
+</html>
