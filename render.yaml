@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: styled-intake
+    env: static
+    buildCommand: ""
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
