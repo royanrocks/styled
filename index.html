@@ -119,31 +119,29 @@
               <input type="email" name="email" autocomplete="email" required />
             </label>
             <label>
-              Phone
-              <input type="tel" name="phone" autocomplete="tel" />
+              Phone *
+              <input type="tel" name="phone" autocomplete="tel" required />
             </label>
           </div>
 
           <div class="form-grid">
             <label>
-              Links to 3-5 outfits you currently wear *
+              Describe 3-5 outfits you currently wear - feel free to add links if possible
               <textarea
                 name="currentOutfitLinks"
                 rows="3"
-                placeholder="Paste photo folder, Instagram, iCloud, Google Drive, or individual links."
-                required
+                placeholder="Example: black jeans with a white tee and sneakers. Add photo folder, Instagram, iCloud, Google Drive, or individual links if possible."
               ></textarea>
             </label>
           </div>
 
           <div class="form-grid">
             <label>
-              Links to 3-5 inspiration photos or styles you like *
+              Links to 3-5 inspiration photos or styles you like
               <textarea
                 name="inspirationLinks"
                 rows="3"
                 placeholder="Paste inspiration links, Pinterest board, screenshots folder, brands, or references."
-                required
               ></textarea>
             </label>
           </div>
@@ -158,8 +156,8 @@
               ></textarea>
             </label>
             <label>
-              Rough budget range *
-              <select name="budget" required>
+              Rough budget range
+              <select name="budget">
                 <option value="" selected disabled>Select one</option>
                 <option value="$0 - use what I already own">$0 - use what I already own</option>
                 <option value="Under $100">Under $100</option>
@@ -181,19 +179,19 @@
 
           <div class="form-grid two-col">
             <label>
-              Stores, brands, people, characters, or styles you like *
-              <textarea name="likes" rows="3" placeholder="Share 2-3 if you can." required></textarea>
+              Stores, brands, people, characters, or styles you like
+              <textarea name="likes" rows="3" placeholder="Share 2-3 if you can."></textarea>
             </label>
             <label>
-              Stores, brands, or styles you dislike *
-              <textarea name="dislikes" rows="3" placeholder="Share 2-3 if you can." required></textarea>
+              Stores, brands, or styles you dislike
+              <textarea name="dislikes" rows="3" placeholder="Share 2-3 if you can."></textarea>
             </label>
           </div>
 
           <fieldset class="choice-fieldset">
-            <legend>Main style problem *</legend>
+            <legend>Main style problem</legend>
             <div class="choice-options">
-              <label><input type="radio" name="mainStyleProblem" value="Dress better for dates" required /> Dress better for dates</label>
+              <label><input type="radio" name="mainStyleProblem" value="Dress better for dates" /> Dress better for dates</label>
               <label><input type="radio" name="mainStyleProblem" value="Look sharper at work" /> Look sharper at work</label>
               <label><input type="radio" name="mainStyleProblem" value="Better everyday outfits" /> Better everyday outfits</label>
               <label><input type="radio" name="mainStyleProblem" value="Use current clothes better" /> Use the clothes I already own better</label>
@@ -214,9 +212,9 @@
           </div>
 
           <fieldset class="choice-fieldset">
-            <legend>Current style confidence *</legend>
+            <legend>Current style confidence</legend>
             <div class="scale-options">
-              <label><input type="radio" name="confidence" value="1 - I feel lost / need a lot of help" required /> 1 - I feel lost / need a lot of help</label>
+              <label><input type="radio" name="confidence" value="1 - I feel lost / need a lot of help" /> 1 - I feel lost / need a lot of help</label>
               <label><input type="radio" name="confidence" value="2 - Some pieces, no clear direction" /> 2 - I have some pieces, but no clear direction</label>
               <label><input type="radio" name="confidence" value="3 - Okay, but inconsistent" /> 3 - I am okay, but inconsistent</label>
               <label><input type="radio" name="confidence" value="4 - Like my style, want to sharpen it" /> 4 - I like my style, but want to sharpen it</label>
@@ -226,12 +224,11 @@
 
           <div class="form-grid">
             <label>
-              What would make this consultation feel useful? *
+              What would make this consultation feel useful?
               <textarea
                 name="successDefinition"
                 rows="4"
                 placeholder="Example: build 3 date-night outfits, look sharper at work, know what not to buy, or use my current wardrobe better."
-                required
               ></textarea>
             </label>
           </div>

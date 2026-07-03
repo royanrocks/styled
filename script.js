@@ -97,14 +97,7 @@ form?.addEventListener("submit", async (event) => {
     "First Name",
     "Last Name",
     "Email",
-    "Current Outfit Links",
-    "Inspiration Links",
-    "Budget",
-    "Likes / References",
-    "Dislikes",
-    "Main Style Problem",
-    "Current Style Confidence",
-    "Success Definition",
+    "Phone",
   ];
 
   const missingField = requiredFields.find((field) => !payload[field]);
