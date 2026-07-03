@@ -1,6 +1,6 @@
 # Styled Intake Site
 
-Static intake site for the Styled personal styling beta consultation.
+Static intake site for Styled by Lawrence Orech.
 
 ## Flow
 
